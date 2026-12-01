@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": 1795793927896,
+  "updated": 1796135431500,
   "wallpaper": {
     "file": "ascii-animation (1).mp4",
     "kind": "video",
@@ -356,7 +356,7 @@
       "aspect": 0.9905660377358491,
       "natural": 0.9905660377358491,
       "w": 267.9427492800634,
-      "z": 198,
+      "z": 2147482029,
       "created": 1791121591433,
       "file": "aiee@alevwida.com.png",
       "x": 2523.1636958400813,
@@ -701,6 +701,20 @@
       "link": "https://varunkhandelwal.in/#work"
     },
     {
+      "id": "mwz546uo96ffb",
+      "kind": "video",
+      "aspect": 1.82648401826484,
+      "natural": 1.82648401826484,
+      "w": 374.25503863807086,
+      "z": 2147482028,
+      "created": 1795793554608,
+      "file": "Screen Recording 2026-11-27 at 16.31.04.mp4",
+      "x": 4576.5676869058025,
+      "y": 277.76906326735724,
+      "rot": 0,
+      "link": "https://jurouxinol.space/"
+    },
+    {
       "id": "muz7vc79lyqv4",
       "kind": "todo",
       "aspect": 0.7759506083460079,
@@ -729,20 +743,6 @@
           "done": false
         }
       ]
-    },
-    {
-      "id": "mwz546uo96ffb",
-      "kind": "video",
-      "aspect": 1.82648401826484,
-      "natural": 1.82648401826484,
-      "w": 374.25503863807086,
-      "z": 2147482028,
-      "created": 1795793554608,
-      "file": "Screen Recording 2026-11-27 at 16.31.04.mp4",
-      "x": 4576.5676869058025,
-      "y": 277.76906326735724,
-      "rot": 0,
-      "link": "https://jurouxinol.space/"
     }
   ]
 }
