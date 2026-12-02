@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": 1796219069781,
+  "updated": 1796219180736,
   "wallpaper": {
     "file": "ascii-animation (1).mp4",
     "kind": "video",
@@ -768,6 +768,19 @@
       "title": "keyaanvegdani.github.io",
       "x": 4197.471897672953,
       "y": 999.5471395972379,
+      "rot": 0
+    },
+    {
+      "id": "mx66in5b4u9zc",
+      "kind": "video",
+      "aspect": 1.909307875894988,
+      "natural": 1.909307875894988,
+      "w": 393.534222911985,
+      "z": 2147482042,
+      "created": 1796219171759,
+      "file": "Screen Recording 2026-12-02 at 14.43.43.mp4",
+      "x": 4892.533593030385,
+      "y": 874.7515438513072,
       "rot": 0
     }
   ]
