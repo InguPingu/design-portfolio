@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": 1796218809006,
+  "updated": 1796219064682,
   "wallpaper": {
     "file": "ascii-animation (1).mp4",
     "kind": "video",
@@ -755,6 +755,19 @@
       "title": "agentiquette.dev",
       "x": 4130.320990871497,
       "y": 812.6504636890265,
+      "rot": 0
+    },
+    {
+      "id": "mx66g9j9c70h2",
+      "kind": "link",
+      "aspect": 4.788273326414019,
+      "w": 306.4494928904972,
+      "z": 2147482041,
+      "created": 1796219060805,
+      "url": "https://keyaanvegdani.github.io/",
+      "title": "keyaanvegdani.github.io",
+      "x": 4197.471897672953,
+      "y": 999.5471395972379,
       "rot": 0
     }
   ]
