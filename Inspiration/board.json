@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": 1796218803961,
+  "updated": 1796218809006,
   "wallpaper": {
     "file": "ascii-animation (1).mp4",
     "kind": "video",
@@ -743,6 +743,19 @@
           "done": false
         }
       ]
+    },
+    {
+      "id": "mx66as1de1zla",
+      "kind": "link",
+      "aspect": 5.029407113998982,
+      "w": 321.88205529593483,
+      "z": 2147482040,
+      "created": 1796218804849,
+      "url": "https://www.agentiquette.dev/animating",
+      "title": "agentiquette.dev",
+      "x": 4130.320990871497,
+      "y": 812.6504636890265,
+      "rot": 0
     }
   ]
 }
