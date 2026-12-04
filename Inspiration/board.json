@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": 1796394068312,
+  "updated": 1796394130728,
   "wallpaper": {
     "file": "ascii-animation (1).mp4",
     "kind": "video",
@@ -782,6 +782,19 @@
       "title": "aiinterface.substack.com",
       "x": 4003.022785820886,
       "y": 974.5082092237358,
+      "rot": 0
+    },
+    {
+      "id": "mx92ojg9eh414",
+      "kind": "video",
+      "aspect": 1.7777777777777777,
+      "natural": 1.7777777777777777,
+      "w": 337.56622022688657,
+      "z": 2147482053,
+      "created": 1796394126969,
+      "file": "ando-jams.mp4",
+      "x": 4847.872367646931,
+      "y": 632.1564676277787,
       "rot": 0
     }
   ]
