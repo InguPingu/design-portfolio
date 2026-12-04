@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": 1796219284418,
+  "updated": 1796394027035,
   "wallpaper": {
     "file": "ascii-animation (1).mp4",
     "kind": "video",
@@ -364,6 +364,36 @@
       "link": "https://www.madhurima.me/home#work"
     },
     {
+      "id": "muz7vc79lyqv4",
+      "kind": "todo",
+      "aspect": 0.7759506083460079,
+      "w": 238.21683676222443,
+      "z": 202,
+      "created": 1791444615813,
+      "x": 3181.9042654533573,
+      "y": 363.14559373598746,
+      "rot": 0,
+      "title": "",
+      "items": [
+        {
+          "text": "Make Claude compress files in portfolio",
+          "done": false
+        },
+        {
+          "text": "Update caser with more of a storytelling format",
+          "done": false
+        },
+        {
+          "text": "Implement Figma MCP",
+          "done": false
+        },
+        {
+          "text": "Make a scroll-in case study (starts like overlay, scrolls into project som (https://alvinn.design/projects/kitchen-experiment)",
+          "done": false
+        }
+      ]
+    },
+    {
       "id": "muzc24382nf61",
       "kind": "video",
       "aspect": 1.797752808988764,
@@ -415,31 +445,6 @@
       "x": 3474.220011593756,
       "y": 451.8481925404106,
       "rot": 0
-    },
-    {
-      "id": "mvp8p8hly9zo4",
-      "kind": "link",
-      "aspect": 5.144633576065804,
-      "w": 329.25654886821144,
-      "z": 2147482048,
-      "created": 1793018131257,
-      "url": "https://aiinterface.substack.com/p/my-agent-studied-400-real-product",
-      "title": "aiinterface.substack.com",
-      "x": 4003.022785820886,
-      "y": 974.5082092237358,
-      "rot": 0
-    },
-    {
-      "id": "mvp8pehvlwkcc",
-      "kind": "note",
-      "aspect": 2.1769712584363723,
-      "w": 241.64380968643732,
-      "z": 2147482047,
-      "created": 1793018139043,
-      "x": 3965.4436626743186,
-      "y": 1067.6085063614512,
-      "rot": 0,
-      "text": "Video:  My Agent Studied 400+ Real Product Pages, Now It Designs Like a Pro"
     },
     {
       "id": "mutvqacanv2d2",
@@ -536,19 +541,6 @@
       "y": 1197.8736201970432,
       "rot": 0,
       "link": "https://isablyns.vercel.app/index.html"
-    },
-    {
-      "id": "mwndp7kj1qmtp",
-      "kind": "link",
-      "aspect": 4.7751734329896935,
-      "w": 305.6110997113404,
-      "z": 2147482045,
-      "created": 1795082378131,
-      "url": "https://anti.as/design",
-      "title": "anti.as",
-      "x": 4326.58333264923,
-      "y": 671.4570109799267,
-      "rot": 0
     },
     {
       "id": "mutx487f2v8b1",
@@ -707,42 +699,12 @@
       "aspect": 1.7937219730941705,
       "natural": 1.7937219730941705,
       "w": 302.00637469926994,
-      "z": 2147482036,
+      "z": 2147482049,
       "created": 1793723133884,
       "file": "add to portfolio-2.mp4",
       "x": 4083.4913339454724,
       "y": 1479.7884411215534,
       "rot": 0
-    },
-    {
-      "id": "muz7vc79lyqv4",
-      "kind": "todo",
-      "aspect": 0.7759506083460079,
-      "w": 238.21683676222443,
-      "z": 202,
-      "created": 1791444615813,
-      "x": 3181.9042654533573,
-      "y": 363.14559373598746,
-      "rot": 0,
-      "title": "",
-      "items": [
-        {
-          "text": "Make Claude compress files in portfolio",
-          "done": false
-        },
-        {
-          "text": "Update caser with more of a storytelling format",
-          "done": false
-        },
-        {
-          "text": "Implement Figma MCP",
-          "done": false
-        },
-        {
-          "text": "Make a scroll-in case study (starts like overlay, scrolls into project som (https://alvinn.design/projects/kitchen-experiment)",
-          "done": false
-        }
-      ]
     },
     {
       "id": "mx66as1de1zla",
@@ -783,6 +745,44 @@
       "y": 874.7515438513072,
       "rot": 0,
       "link": "https://keyaanvegdani.github.io/"
+    },
+    {
+      "id": "mwndp7kj1qmtp",
+      "kind": "link",
+      "aspect": 4.7751734329896935,
+      "w": 305.6110997113404,
+      "z": 2147482045,
+      "created": 1795082378131,
+      "url": "https://anti.as/design",
+      "title": "anti.as",
+      "x": 4326.58333264923,
+      "y": 671.4570109799267,
+      "rot": 0
+    },
+    {
+      "id": "mvp8pehvlwkcc",
+      "kind": "note",
+      "aspect": 2.1769712584363723,
+      "w": 241.64380968643732,
+      "z": 2147482047,
+      "created": 1793018139043,
+      "x": 3965.4436626743186,
+      "y": 1067.6085063614512,
+      "rot": 0,
+      "text": "Video:  My Agent Studied 400+ Real Product Pages, Now It Designs Like a Pro"
+    },
+    {
+      "id": "mvp8p8hly9zo4",
+      "kind": "link",
+      "aspect": 5.144633576065804,
+      "w": 329.25654886821144,
+      "z": 2147482048,
+      "created": 1793018131257,
+      "url": "https://aiinterface.substack.com/p/my-agent-studied-400-real-product",
+      "title": "aiinterface.substack.com",
+      "x": 4003.022785820886,
+      "y": 974.5082092237358,
+      "rot": 0
     }
   ]
 }
