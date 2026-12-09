@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": 1796819080016,
+  "updated": 1796819099477,
   "wallpaper": {
     "file": "ascii-animation (1).mp4",
     "kind": "video",
@@ -809,7 +809,8 @@
       "file": "Screen Recording 2026-12-09 at 13.23.24.mp4",
       "x": 5087.139348221865,
       "y": 576.8431034679644,
-      "rot": 0
+      "rot": 0,
+      "link": "https://smor.studio/"
     }
   ]
 }
