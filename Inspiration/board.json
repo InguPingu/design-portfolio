@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": 1796394262752,
+  "updated": 1796819080016,
   "wallpaper": {
     "file": "ascii-animation (1).mp4",
     "kind": "video",
@@ -364,36 +364,6 @@
       "link": "https://www.madhurima.me/home#work"
     },
     {
-      "id": "muz7vc79lyqv4",
-      "kind": "todo",
-      "aspect": 0.7759506083460079,
-      "w": 238.21683676222443,
-      "z": 202,
-      "created": 1791444615813,
-      "x": 3181.9042654533573,
-      "y": 363.14559373598746,
-      "rot": 0,
-      "title": "",
-      "items": [
-        {
-          "text": "Make Claude compress files in portfolio",
-          "done": false
-        },
-        {
-          "text": "Update caser with more of a storytelling format",
-          "done": false
-        },
-        {
-          "text": "Implement Figma MCP",
-          "done": false
-        },
-        {
-          "text": "Make a scroll-in case study (starts like overlay, scrolls into project som (https://alvinn.design/projects/kitchen-experiment)",
-          "done": false
-        }
-      ]
-    },
-    {
       "id": "muzc24382nf61",
       "kind": "video",
       "aspect": 1.797752808988764,
@@ -527,20 +497,6 @@
       "y": 352.2408374500827,
       "rot": 0,
       "link": "https://alvinn.design/"
-    },
-    {
-      "id": "mw0tyf0ne9nla",
-      "kind": "video",
-      "aspect": 1.7937219730941705,
-      "natural": 1.7937219730941705,
-      "w": 571.5565947006442,
-      "z": 2147482051,
-      "created": 1793718959495,
-      "file": "add to portfolio.mp4",
-      "x": 4404.69564156833,
-      "y": 1197.8736201970432,
-      "rot": 0,
-      "link": "https://isablyns.vercel.app/index.html"
     },
     {
       "id": "mutx487f2v8b1",
@@ -694,19 +650,6 @@
       "link": "https://ednaho.com/"
     },
     {
-      "id": "mw0wfvzwcz30p",
-      "kind": "video",
-      "aspect": 1.7937219730941705,
-      "natural": 1.7937219730941705,
-      "w": 302.00637469926994,
-      "z": 2147482049,
-      "created": 1793723133884,
-      "file": "add to portfolio-2.mp4",
-      "x": 4083.4913339454724,
-      "y": 1479.7884411215534,
-      "rot": 0
-    },
-    {
       "id": "mx66as1de1zla",
       "kind": "link",
       "aspect": 5.029407113998982,
@@ -772,6 +715,19 @@
       "text": "Video:  My Agent Studied 400+ Real Product Pages, Now It Designs Like a Pro"
     },
     {
+      "id": "mw0wfvzwcz30p",
+      "kind": "video",
+      "aspect": 1.7937219730941705,
+      "natural": 1.7937219730941705,
+      "w": 302.00637469926994,
+      "z": 2147482049,
+      "created": 1793723133884,
+      "file": "add to portfolio-2.mp4",
+      "x": 4083.4913339454724,
+      "y": 1479.7884411215534,
+      "rot": 0
+    },
+    {
       "id": "mvp8p8hly9zo4",
       "kind": "link",
       "aspect": 5.144633576065804,
@@ -783,6 +739,20 @@
       "x": 4003.022785820886,
       "y": 974.5082092237358,
       "rot": 0
+    },
+    {
+      "id": "mw0tyf0ne9nla",
+      "kind": "video",
+      "aspect": 1.7937219730941705,
+      "natural": 1.7937219730941705,
+      "w": 571.5565947006442,
+      "z": 2147482051,
+      "created": 1793718959495,
+      "file": "add to portfolio.mp4",
+      "x": 4404.69564156833,
+      "y": 1197.8736201970432,
+      "rot": 0,
+      "link": "https://isablyns.vercel.app/index.html"
     },
     {
       "id": "mx92ojg9eh414",
@@ -797,6 +767,49 @@
       "y": 632.1564676277787,
       "rot": 0,
       "link": "https://www.agentiquette.dev/"
+    },
+    {
+      "id": "muz7vc79lyqv4",
+      "kind": "todo",
+      "aspect": 0.7759506083460079,
+      "w": 238.21683676222443,
+      "z": 202,
+      "created": 1791444615813,
+      "x": 3181.9042654533573,
+      "y": 363.14559373598746,
+      "rot": 0,
+      "title": "",
+      "items": [
+        {
+          "text": "Make Claude compress files in portfolio",
+          "done": false
+        },
+        {
+          "text": "Update caser with more of a storytelling format",
+          "done": false
+        },
+        {
+          "text": "Implement Figma MCP",
+          "done": false
+        },
+        {
+          "text": "Make a scroll-in case study (starts like overlay, scrolls into project som (https://alvinn.design/projects/kitchen-experiment)",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "mxg3omvqgqklh",
+      "kind": "video",
+      "aspect": 1.8018018018018018,
+      "natural": 1.8018018018018018,
+      "w": 363.4601202801974,
+      "z": 2147482054,
+      "created": 1796819074262,
+      "file": "Screen Recording 2026-12-09 at 13.23.24.mp4",
+      "x": 5087.139348221865,
+      "y": 576.8431034679644,
+      "rot": 0
     }
   ]
 }
