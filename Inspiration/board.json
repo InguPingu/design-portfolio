@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": 1796819110981,
+  "updated": 1796987763492,
   "wallpaper": {
     "file": "ascii-animation (1).mp4",
     "kind": "video",
@@ -769,6 +769,20 @@
       "link": "https://www.agentiquette.dev/"
     },
     {
+      "id": "mxg3omvqgqklh",
+      "kind": "video",
+      "aspect": 1.8018018018018018,
+      "natural": 1.8018018018018018,
+      "w": 363.4601202801974,
+      "z": 2147482054,
+      "created": 1796819074262,
+      "file": "Screen Recording 2026-12-09 at 13.23.24.mp4",
+      "x": 5083.501123267339,
+      "y": 433.0678248320129,
+      "rot": 0,
+      "link": "https://smor.studio/"
+    },
+    {
       "id": "muz7vc79lyqv4",
       "kind": "todo",
       "aspect": 0.7759506083460079,
@@ -799,18 +813,17 @@
       ]
     },
     {
-      "id": "mxg3omvqgqklh",
+      "id": "mxiw4543gc5p6",
       "kind": "video",
       "aspect": 1.8018018018018018,
       "natural": 1.8018018018018018,
-      "w": 363.4601202801974,
-      "z": 2147482054,
-      "created": 1796819074262,
-      "file": "Screen Recording 2026-12-09 at 13.23.24.mp4",
-      "x": 5083.501123267339,
-      "y": 433.0678248320129,
-      "rot": 0,
-      "link": "https://smor.studio/"
+      "w": 333.6065648884901,
+      "z": 2147482055,
+      "created": 1796987759331,
+      "file": "Screen Recording 2026-12-11 at 12.15.06.mp4",
+      "x": 4353.363887766208,
+      "y": 386.69365338728795,
+      "rot": 0
     }
   ]
 }
