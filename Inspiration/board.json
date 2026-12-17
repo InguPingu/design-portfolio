@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": 1797519424684,
+  "updated": 1797519628982,
   "wallpaper": {
     "file": "ascii-animation (1).mp4",
     "kind": "video",
@@ -839,6 +839,19 @@
       "y": 121.29468243359383,
       "rot": 0,
       "link": "https://ameliazhang.vercel.app/"
+    },
+    {
+      "id": "mxrorsc8yu23j",
+      "kind": "video",
+      "aspect": 1.8957345971563981,
+      "natural": 1.8957345971563981,
+      "w": 371.67057030715273,
+      "z": 2147482062,
+      "created": 1797519621176,
+      "file": "Screen Recording 2026-12-17 at 15.57.17.mp4",
+      "x": 4196.160533281555,
+      "y": -13.952551405283252,
+      "rot": 0
     }
   ]
 }
