@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": 1797518686971,
+  "updated": 1797518802806,
   "wallpaper": {
     "file": "ascii-animation (1).mp4",
     "kind": "video",
@@ -825,6 +825,19 @@
       "y": 433.0678248320129,
       "rot": 0,
       "link": "https://smor.studio/"
+    },
+    {
+      "id": "mxroa22c0aono",
+      "kind": "video",
+      "aspect": 1.8957345971563981,
+      "natural": 1.8957345971563981,
+      "w": 308.64515236524363,
+      "z": 2147482061,
+      "created": 1797518793972,
+      "file": "Screen Recording 2026-12-17 at 15.45.47.mp4",
+      "x": 3456.194256793065,
+      "y": 818.7499024435998,
+      "rot": 0
     }
   ]
 }
