@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": 1797519628982,
+  "updated": 1797519679751,
   "wallpaper": {
     "file": "ascii-animation (1).mp4",
     "kind": "video",
@@ -851,7 +851,8 @@
       "file": "Screen Recording 2026-12-17 at 15.57.17.mp4",
       "x": 4196.160533281555,
       "y": -13.952551405283252,
-      "rot": 0
+      "rot": 0,
+      "link": "https://www.gowthamganesan.com/#work"
     }
   ]
 }
