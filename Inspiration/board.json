@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": 1797519679751,
+  "updated": 1798466847120,
   "wallpaper": {
     "file": "ascii-animation (1).mp4",
     "kind": "video",
@@ -182,20 +182,6 @@
       "y": 1022.123084485,
       "rot": 0,
       "link": "https://www.cindyly.design/?tama"
-    },
-    {
-      "id": "mutv02gvi8yev",
-      "kind": "video",
-      "aspect": 1.797752808988764,
-      "natural": 1.797752808988764,
-      "w": 308.9963111722113,
-      "z": 2147482060,
-      "created": 1791120670591,
-      "file": "Screen Recording 2026-10-04 at 15.30.27.mp4",
-      "x": 2069.8805750476977,
-      "y": 575.6462634301482,
-      "rot": 0,
-      "link": "https://www.maretto.is/"
     },
     {
       "id": "mutug907fnkat",
@@ -435,7 +421,7 @@
       "aspect": 1.797752808988764,
       "natural": 1.797752808988764,
       "w": 561.1634081730699,
-      "z": 2147482012,
+      "z": 2147482063,
       "created": 1791120422296,
       "file": "Untitled 2.mp4",
       "x": 1377.2330426772583,
@@ -623,20 +609,6 @@
       "link": "https://jennywen.ca/"
     },
     {
-      "id": "mv7zbxyux6dox",
-      "kind": "video",
-      "aspect": 1.797752808988764,
-      "natural": 1.797752808988764,
-      "w": 558.4514438459001,
-      "z": 2147482059,
-      "created": 1791974469558,
-      "file": "Untitled.mp4",
-      "x": 3437.5936917266704,
-      "y": 1102.681867264693,
-      "rot": 0,
-      "link": "https://ednaho.com/"
-    },
-    {
       "id": "mx66as1de1zla",
       "kind": "link",
       "aspect": 5.029407113998982,
@@ -661,20 +633,6 @@
       "x": 4519.857262819021,
       "y": 891.9877727330935,
       "rot": 0
-    },
-    {
-      "id": "mx66in5b4u9zc",
-      "kind": "video",
-      "aspect": 1.909307875894988,
-      "natural": 1.909307875894988,
-      "w": 393.534222911985,
-      "z": 2147482058,
-      "created": 1796219171759,
-      "file": "Screen Recording 2026-12-02 at 14.43.43.mp4",
-      "x": 4892.533593030385,
-      "y": 874.7515438513072,
-      "rot": 0,
-      "link": "https://keyaanvegdani.github.io/"
     },
     {
       "id": "mwndp7kj1qmtp",
@@ -770,34 +728,18 @@
       "link": "https://falkor.com/"
     },
     {
-      "id": "muz7vc79lyqv4",
-      "kind": "todo",
-      "aspect": 0.7759506083460079,
-      "w": 238.21683676222443,
-      "z": 202,
-      "created": 1791444615813,
-      "x": 3181.9042654533573,
-      "y": 363.14559373598746,
+      "id": "mxg3omvqgqklh",
+      "kind": "video",
+      "aspect": 1.8018018018018018,
+      "natural": 1.8018018018018018,
+      "w": 363.4601202801974,
+      "z": 2147482056,
+      "created": 1796819074262,
+      "file": "Screen Recording 2026-12-09 at 13.23.24.mp4",
+      "x": 5083.501123267339,
+      "y": 433.0678248320129,
       "rot": 0,
-      "title": "",
-      "items": [
-        {
-          "text": "Make Claude compress files in portfolio",
-          "done": false
-        },
-        {
-          "text": "Update caser with more of a storytelling format",
-          "done": false
-        },
-        {
-          "text": "Implement Figma MCP",
-          "done": false
-        },
-        {
-          "text": "Make a scroll-in case study (starts like overlay, scrolls into project som (https://alvinn.design/projects/kitchen-experiment)",
-          "done": false
-        }
-      ]
+      "link": "https://smor.studio/"
     },
     {
       "id": "mvthibzsnbz8e",
@@ -813,18 +755,46 @@
       "rot": 0
     },
     {
-      "id": "mxg3omvqgqklh",
+      "id": "mx66in5b4u9zc",
       "kind": "video",
-      "aspect": 1.8018018018018018,
-      "natural": 1.8018018018018018,
-      "w": 363.4601202801974,
-      "z": 2147482056,
-      "created": 1796819074262,
-      "file": "Screen Recording 2026-12-09 at 13.23.24.mp4",
-      "x": 5083.501123267339,
-      "y": 433.0678248320129,
+      "aspect": 1.909307875894988,
+      "natural": 1.909307875894988,
+      "w": 393.534222911985,
+      "z": 2147482058,
+      "created": 1796219171759,
+      "file": "Screen Recording 2026-12-02 at 14.43.43.mp4",
+      "x": 4892.533593030385,
+      "y": 874.7515438513072,
       "rot": 0,
-      "link": "https://smor.studio/"
+      "link": "https://keyaanvegdani.github.io/"
+    },
+    {
+      "id": "mv7zbxyux6dox",
+      "kind": "video",
+      "aspect": 1.797752808988764,
+      "natural": 1.797752808988764,
+      "w": 558.4514438459001,
+      "z": 2147482059,
+      "created": 1791974469558,
+      "file": "Untitled.mp4",
+      "x": 3437.5936917266704,
+      "y": 1102.681867264693,
+      "rot": 0,
+      "link": "https://ednaho.com/"
+    },
+    {
+      "id": "mutv02gvi8yev",
+      "kind": "video",
+      "aspect": 1.797752808988764,
+      "natural": 1.797752808988764,
+      "w": 308.9963111722113,
+      "z": 2147482060,
+      "created": 1791120670591,
+      "file": "Screen Recording 2026-10-04 at 15.30.27.mp4",
+      "x": 2069.8805750476977,
+      "y": 575.6462634301482,
+      "rot": 0,
+      "link": "https://www.maretto.is/"
     },
     {
       "id": "mxroa22c0aono",
@@ -853,6 +823,36 @@
       "y": -13.952551405283252,
       "rot": 0,
       "link": "https://www.gowthamganesan.com/#work"
+    },
+    {
+      "id": "muz7vc79lyqv4",
+      "kind": "todo",
+      "aspect": 0.7759506083460079,
+      "w": 238.21683676222443,
+      "z": 202,
+      "created": 1791444615813,
+      "x": 3181.9042654533573,
+      "y": 363.14559373598746,
+      "rot": 0,
+      "title": "",
+      "items": [
+        {
+          "text": "Make Claude compress files in portfolio",
+          "done": false
+        },
+        {
+          "text": "Update caser with more of a storytelling format",
+          "done": false
+        },
+        {
+          "text": "Implement Figma MCP",
+          "done": false
+        },
+        {
+          "text": "Make a scroll-in case study (starts like overlay, scrolls into project som (https://alvinn.design/projects/kitchen-experiment)",
+          "done": false
+        }
+      ]
     }
   ]
 }
