@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": 1798466847120,
+  "updated": 1798557986735,
   "wallpaper": {
     "file": "ascii-animation (1).mp4",
     "kind": "video",
@@ -416,20 +416,6 @@
       "rot": 0
     },
     {
-      "id": "mutuuqvs3o2qs",
-      "kind": "video",
-      "aspect": 1.797752808988764,
-      "natural": 1.797752808988764,
-      "w": 561.1634081730699,
-      "z": 2147482063,
-      "created": 1791120422296,
-      "file": "Untitled 2.mp4",
-      "x": 1377.2330426772583,
-      "y": 610.5229421049229,
-      "rot": 0,
-      "link": "https://jennwchoi.com/about"
-    },
-    {
       "id": "mvs2ykqvpdffb",
       "kind": "video",
       "aspect": 1.797752808988764,
@@ -463,7 +449,7 @@
       "aspect": 1.8018018018018018,
       "natural": 1.8018018018018018,
       "w": 368.7076422946241,
-      "z": 2147482019,
+      "z": 2147482064,
       "created": 1791119745948,
       "file": "Screen Recording 2026-10-04 at 13.25.56 (1).mp4",
       "x": 1752.31975337922,
@@ -823,6 +809,20 @@
       "y": -13.952551405283252,
       "rot": 0,
       "link": "https://www.gowthamganesan.com/#work"
+    },
+    {
+      "id": "mutuuqvs3o2qs",
+      "kind": "video",
+      "aspect": 1.797752808988764,
+      "natural": 1.797752808988764,
+      "w": 561.1634081730699,
+      "z": 2147482063,
+      "created": 1791120422296,
+      "file": "Untitled 2.mp4",
+      "x": 1377.2330426772583,
+      "y": 610.5229421049229,
+      "rot": 0,
+      "link": "https://jennwchoi.com/about"
     },
     {
       "id": "muz7vc79lyqv4",
